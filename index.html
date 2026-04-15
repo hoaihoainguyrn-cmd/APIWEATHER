@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dự báo Thời tiết</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-card">
+        <h2>Dự báo Thời tiết</h2>
+        <div class="search-box">
+            <input type="text" id="cityInput" placeholder="Nhập tên thành phố ">
+            <button id="searchBtn">Xem</button>
+        </div>
+
+        <div id="weatherResult" class="hidden">
+            <h3 id="cityName">---</h3>
+            <img id="weatherIcon" src="" alt="">
+            <p class="temp"><span id="tempValue">0</span>°C</p>
+            <p>Độ ẩm: <span id="humidityValue">0</span>%</p>
+            <p id="description">Đang tải...</p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
